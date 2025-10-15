@@ -1,0 +1,20 @@
+:root{--bg:#f6fbff;--card:#ffffff;--accent:#0b67ff;--muted:#6b7280;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial;background:var(--bg);color:#111}
+.app{display:flex;min-height:100vh}
+.sidebar{width:220px;background:linear-gradient(180deg,#0b67ff,#0c52d6);color:#fff;padding:20px 12px;display:flex;flex-direction:column}
+.brand{font-weight:700;font-size:20px;margin-bottom:18px}
+.sidebar nav a{color:rgba(255,255,255,0.95);display:block;padding:8px 10px;border-radius:8px;text-decoration:none;margin-bottom:6px}
+.sidebar nav a:hover{background:rgba(255,255,255,0.06)}
+.main{flex:1;display:flex;flex-direction:column}
+.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:transparent}
+.content{padding:20px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(13,38,77,0.06);margin-bottom:16px}
+h1,h2{margin:0 0 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;font-size:14px}
+.btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;display:inline-block}
+.btn.small{padding:6px 8px;font-size:13px}
+form.row{display:flex;gap:10px;flex-wrap:wrap}
+input,select{padding:8px;border-radius:8px;border:1px solid #e6eefc;background:#fff}
+@media(max-width:900px){.sidebar{display:none}.app{flex-direction:column}.topbar{position:sticky;top:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.05)} .main{padding:0}}
